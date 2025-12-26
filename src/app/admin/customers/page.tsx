@@ -12,9 +12,9 @@ import { Users } from "lucide-react";
 export default function AdminCustomersPage() {
   return (
     <AdminLayout>
-      <div className="p-6 space-y-6">
+      <div className="space-y-6 p-6">
         <div>
-          <h1 className="text-3xl font-bold mb-2">Customers</h1>
+          <h1 className="mb-2 text-3xl font-bold">Customers</h1>
           <p className="text-muted-foreground">
             View and manage customer accounts
           </p>
@@ -22,7 +22,7 @@ export default function AdminCustomersPage() {
 
         <Card>
           <CardContent className="flex flex-col items-center justify-center py-16">
-            <Users className="h-16 w-16 text-muted-foreground mb-4" />
+            <Users className="text-muted-foreground mb-4 h-16 w-16" />
             <CardTitle className="mb-2">Customer Management</CardTitle>
             <CardDescription>This feature is coming soon</CardDescription>
           </CardContent>
